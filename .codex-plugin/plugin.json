@@ -1,6 +1,6 @@
 {
   "name": "symboulos",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Red-team a decision before you commit to it, and look back at what you decided and why. Connects Codex to your Symboulos account.",
   "author": {
     "name": "Symboulos",
