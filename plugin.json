@@ -1,0 +1,41 @@
+{
+  "name": "symboulos",
+  "version": "0.1.2",
+  "description": "Red-team a decision before you commit to it, and look back at what you decided and why. Connects Codex to your Symboulos account.",
+  "author": {
+    "name": "Symboulos",
+    "url": "https://app.symboulos.ai"
+  },
+  "homepage": "https://app.symboulos.ai",
+  "keywords": [
+    "decisions",
+    "red-team",
+    "critical-thinking",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Symboulos",
+        "shortDescription": "Red-team a decision before you commit to it",
+        "longDescription": "Challenge the assumptions behind a plan, see the risks and blind spots, ask follow-up questions, and look back at what you decided and why. Works from your own Symboulos account.",
+        "developerName": "Symboulos",
+        "category": "Productivity",
+        "websiteURL": "https://app.symboulos.ai",
+        "defaultPrompt": [
+          "Red-team this plan before I commit to it",
+          "What did we decide about this, and why?"
+        ],
+        "capabilities": [
+          "Interactive"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png",
+        "supportURL": "mailto:info@symboulos.ai",
+        "privacyPolicyURL": "https://app.symboulos.ai/privacy.html",
+        "termsOfServiceURL": "https://app.symboulos.ai/terms.html"
+      }
+    }
+  },
+  "license": "MIT"
+}

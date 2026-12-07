@@ -1,0 +1,13 @@
+{
+  "name": "symboulos",
+  "owner": {
+    "name": "Symboulos"
+  },
+  "plugins": [
+    {
+      "name": "symboulos",
+      "source": "./",
+      "description": "Red-team a decision before you commit to it, and look back at what you decided and why. Connects Codex to your Symboulos account."
+    }
+  ]
+}

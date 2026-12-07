@@ -1,0 +1,18 @@
+{
+  "name": "symboulos",
+  "version": "0.1.2",
+  "description": "Red-team a decision before you commit to it, and look back at what you decided and why. Connects Claude to your Symboulos account.",
+  "author": {
+    "name": "Symboulos"
+  },
+  "homepage": "https://app.symboulos.ai",
+  "keywords": [
+    "decisions",
+    "red-team",
+    "critical-thinking",
+    "mcp"
+  ],
+  "icon": "./assets/icon.png",
+  "mcpServers": "./.claude-plugin/mcp.json",
+  "license": "MIT"
+}
