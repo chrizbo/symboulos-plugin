@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "symboulos": {
-      "type": "http",
-      "url": "${SYMBOULOS_MCP_URL:-https://app.symboulos.ai/mcp}"
-    }
-  }
-}

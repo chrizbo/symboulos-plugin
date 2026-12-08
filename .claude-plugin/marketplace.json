@@ -7,7 +7,10 @@
     {
       "name": "symboulos",
       "source": "./",
-      "description": "Red-team a decision before you commit to it, and look back at what you decided and why. Connects Codex to your Symboulos account."
+      "description": "Red-team a decision before you commit to it, and look back at what you decided and why. Connects Claude to your Symboulos account."
     }
-  ]
+  ],
+  "metadata": {
+    "description": "Symboulos plugins for Claude: red-team a decision before you commit to it."
+  }
 }
