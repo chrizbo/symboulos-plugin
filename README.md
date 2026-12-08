@@ -4,7 +4,7 @@ Connects Claude or Codex to your own Symboulos account (https://app.symboulos.ai
 
 ## What it does
 
-- **Red-team this plan:** asks for your own view in your own words, then runs a Symboulos analysis and shows the verdict, the most fragile assumptions and the biggest risks. You can ask follow-up questions about the result.
+- **Red-team this plan:** asks where you stand, then runs a Symboulos analysis and shows the verdict, the most fragile assumptions and the biggest risks. You can ask follow-up questions about the result.
 - **What did we decide:** searches your saved decisions and reads the report, so you can see what you decided, why, and what has changed.
 
 ## Connecting and data
