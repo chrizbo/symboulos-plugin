@@ -1,6 +1,6 @@
 {
   "name": "symboulos",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Red-team a decision before you commit to it, and look back at what you decided and why. Connects Codex to your Symboulos account.",
   "author": {
     "name": "Symboulos",
@@ -17,7 +17,7 @@
     "com.openai": {
       "interface": {
         "displayName": "Symboulos",
-        "shortDescription": "Red-team a decision before you commit to it",
+        "shortDescription": "Stress-test your decisions",
         "longDescription": "Challenge the assumptions behind a plan, see the risks and blind spots, ask follow-up questions, and look back at what you decided and why. Works from your own Symboulos account.",
         "developerName": "Symboulos",
         "category": "Productivity",
