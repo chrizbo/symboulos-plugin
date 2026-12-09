@@ -1,6 +1,6 @@
 {
   "name": "symboulos",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Red-team a decision before you commit to it, and look back at what you decided and why. Connects Claude to your Symboulos account.",
   "author": {
     "name": "Symboulos"
