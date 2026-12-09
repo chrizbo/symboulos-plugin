@@ -1,6 +1,11 @@
 # Symboulos plugin
 
-Connects Claude or Codex to your own Symboulos account (https://app.symboulos.ai) so you can red-team a decision before you commit to it, and look back at what you decided and why.
+Connects your assistant to your own Symboulos account (https://app.symboulos.ai) so you can red-team a decision before you commit to it, and look back at what you decided and why.
+
+## Where to get it
+
+- **Claude:** this plugin is published from https://github.com/chrizbo/symboulos-plugin. The Symboulos connector is also listed in Claude's directory.
+- **ChatGPT and Codex:** install Symboulos from OpenAI's plugin directory. That listing is in review.
 
 ## What it does
 
