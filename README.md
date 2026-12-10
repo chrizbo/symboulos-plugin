@@ -5,7 +5,7 @@ Connects your assistant to your own Symboulos account (https://app.symboulos.ai)
 ## Where to get it
 
 - **Claude:** this plugin is published from https://github.com/chrizbo/symboulos-plugin. The Symboulos connector is also listed in Claude's directory.
-- **ChatGPT and Codex:** install Symboulos from OpenAI's plugin directory. That listing is in review.
+- **ChatGPT and Codex:** [install Symboulos from OpenAI's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b18537fffbc8191aae3ab09d139da3f).
 
 ## What it does
 
